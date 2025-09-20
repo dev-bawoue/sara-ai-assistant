@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dataplex": {
+      "command": "C:\\Users\\Prince\\Documents\\BAWOUE-AGENT-SARA-BACKEND\\train-model-api\\mcp-tools\\toolbox.exe",
+      "args": ["--prebuilt", "dataplex", "--stdio"],
+      "env": {
+        "DATAPLEX_PROJECT": "precise-equator-274319",
+        "GOOGLE_APPLICATION_CREDENTIALS": "C:\\Users\\Prince\\Documents\\BAWOUE-AGENT-SARA-BACKEND\\train-model-api\\precise-equator-274319-febbdaa2f15a.json"
+      }
+    }
+  }
+}
