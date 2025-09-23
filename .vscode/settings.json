@@ -1,0 +1,8 @@
+{
+  "python.analysis.extraPaths": [
+    "./train-model-api/services",
+    "./train-model-api/routes",
+    "./train-model-api/core",
+    "./train-model-api/managers"
+  ]
+}
